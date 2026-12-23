@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-eyes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/222",
+  "minHeightPx": 430,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "eyes": {
+      "type": "enum",
+      "values": [
+        "two",
+        "one"
+      ],
+      "default": "two"
+    },
+    "size": {
+      "type": "number",
+      "min": 6,
+      "max": 44,
+      "default": 11,
+      "step": 1
+    },
+    "place": {
+      "type": "number",
+      "min": 110,
+      "max": 230,
+      "default": 150,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "both-eyes",
+      "label": {
+        "en": "Two eyes, A and B, look past a small body C: between P and E no part of the wall is hidden from both.",
+        "es-MX": "Dos ojos, A y B, miran más allá de un cuerpo pequeño C: entre P y E ninguna parte de la pared se oculta a los dos."
+      },
+      "params": {},
+      "file": "plates/both-eyes.svg",
+      "format": "svg"
+    },
+    {
+      "id": "one-eye",
+      "label": {
+        "en": "One eye, S: the body F hides a whole strip of the wall.",
+        "es-MX": "Un solo ojo, S: el cuerpo F oculta una franja entera de la pared."
+      },
+      "params": {
+        "eyes": "one"
+      },
+      "file": "plates/one-eye.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-large-body",
+      "label": {
+        "en": "A body wider than the space between the eyes hides a strip from both.",
+        "es-MX": "Un cuerpo más ancho que el espacio entre los ojos oculta una franja a los dos."
+      },
+      "params": {
+        "size": 44
+      },
+      "file": "plates/a-large-body.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body between the eyes and a wall. Each eye loses a strip of the wall behind it. When the body is narrower than the space between the eyes, each strip is seen by the other eye, and nothing stays hidden. A painted body hides all that is behind it.",
+      "es-MX": "Un cuerpo entre los ojos y una pared. Cada ojo pierde una franja de la pared que está detrás. Si el cuerpo es más angosto que el espacio entre los ojos, cada franja la ve el otro ojo y nada queda oculto. Un cuerpo pintado oculta todo lo que tiene detrás."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

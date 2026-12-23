@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "blue-of-the-sky",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/208",
+  "minHeightPx": 390,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "rise": {
+      "type": "number",
+      "min": 0,
+      "max": 90,
+      "default": 35,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "three-lines",
+      "label": {
+        "en": "Three lines from the eye P through the air: to D at the horizon, to S, and to R overhead.",
+        "es-MX": "Tres líneas del ojo P a través del aire: a D en el horizonte, a S y a R sobre la cabeza."
+      },
+      "params": {},
+      "file": "plates/three-lines.svg",
+      "format": "svg"
+    },
+    {
+      "id": "near-the-horizon",
+      "label": {
+        "en": "Close to the horizon the line of sight stays long in the air, and the sky is almost white.",
+        "es-MX": "Cerca del horizonte la vista hace un camino largo por el aire, y el Cielo es casi blanco."
+      },
+      "params": {
+        "rise": 8
+      },
+      "file": "plates/near-the-horizon.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The earth, the thick air over it and an eye at P. The line to the horizon D stays longest in the air, the line S less, and the line R overhead least. The strip beside it is the sky from the horizon to overhead: the dark beyond, seen through more or less of the lit air. The air is drawn much deeper than it is; the strip and the numbers follow its true depth.",
+      "es-MX": "La tierra, el aire grueso encima y un ojo en P. La línea al horizonte D es la que más camino hace por el aire; la línea S, menos, y la R, sobre la cabeza, menos que todas. La franja de al lado es el Cielo desde el horizonte hasta lo alto: la obscuridad de más allá, vista a través de más o de menos aire iluminado. El aire se dibuja mucho más alto de lo que es; la franja y los números siguen su altura verdadera."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

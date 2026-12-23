@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-walls",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/268",
+  "minHeightPx": 480,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "sides": {
+      "type": "enum",
+      "values": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "default": "4"
+    },
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 90,
+      "default": 30,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "square",
+      "label": {
+        "en": "A square blue solid between a white wall and a black one: light and dark meet at a corner.",
+        "es-MX": "Un cuerpo azul cuadrado entre una pared blanca y otra negra: el claro y el oscuro se cortan en la esquina."
+      },
+      "params": {},
+      "file": "plates/square.svg",
+      "format": "svg"
+    },
+    {
+      "id": "nearly-round",
+      "label": {
+        "en": "The same with twelve sides: the tints go from light to dark by small steps.",
+        "es-MX": "Lo mismo con doce lados: las tintas van del claro al oscuro por pasos cortos."
+      },
+      "params": {
+        "sides": "12",
+        "turn": 15
+      },
+      "file": "plates/nearly-round.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A blue solid stands between a white wall and a black one. Its darkest tint is three spoonfuls of black to one of blue, and its lightest is blue alone. A square solid passes from one to the other at a corner. With more sides the change is slower, until the solid looks round. The row below lays out the sides, each with its spoonfuls of black.",
+      "es-MX": "Un cuerpo azul está entre una pared blanca y otra negra. Su tinta más oscura lleva tres cucharadas de negro y una de azul; la más clara es azul solo. Un cuerpo cuadrado pasa de una a otra en la esquina. Con más lados el cambio es más lento, hasta que el cuerpo parece redondo. La fila de abajo extiende los lados, cada uno con sus cucharadas de negro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

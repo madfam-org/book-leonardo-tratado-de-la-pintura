@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "figure-on-a-vault",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/244",
+  "minHeightPx": 440,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "away": {
+      "type": "number",
+      "min": 14,
+      "max": 30,
+      "default": 20,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "from-twenty-braccia",
+      "label": {
+        "en": "The lines from the true figure to the eye F cut the vault M R, and give the places of its upper half.",
+        "es-MX": "Las líneas de la figura verdadera al ojo F cortan la bóveda M R y dan los lugares de su mitad alta."
+      },
+      "params": {},
+      "file": "plates/from-twenty-braccia.svg",
+      "format": "svg"
+    },
+    {
+      "id": "from-close-by",
+      "label": {
+        "en": "From fourteen braccia, the upper half takes another measure on the vault.",
+        "es-MX": "Desde catorce brazas, la mitad alta toma otra medida en la bóveda."
+      },
+      "params": {
+        "away": 14
+      },
+      "file": "plates/from-close-by.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "From the side, a wall M N twelve braccia high and the vault M R over it. Behind them stands the true figure of twenty-four braccia, as a broken line. The lines from its divisions to the eye F cut the vault where each part must be painted. At the right, the figure as it is painted, with the wall and the vault laid flat.",
+      "es-MX": "De costado, una pared M N de doce brazas de alto y la bóveda M R encima. Detrás está la figura verdadera de veinte y cuatro brazas, como línea cortada. Las líneas de sus divisiones al ojo F cortan la bóveda en donde ha de pintarse cada parte. A la derecha, la figura como se pinta, con la pared y la bóveda extendidas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

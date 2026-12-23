@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "visual-pyramid",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/214",
+  "minHeightPx": 400,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "glass": {
+      "type": "number",
+      "min": 1,
+      "max": 9,
+      "default": 4,
+      "step": 0.5
+    }
+  },
+  "plates": [
+    {
+      "id": "the-glass",
+      "label": {
+        "en": "The glass D E at four tenths of the way: the figure O P is four tenths as tall as B C.",
+        "es-MX": "El cristal D E a cuatro décimos del camino: la figura O P mide cuatro décimos de B C."
+      },
+      "params": {},
+      "file": "plates/the-glass.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-glass-near-the-figure",
+      "label": {
+        "en": "The glass at eight tenths of the way: the figure on it is almost as tall as the natural one.",
+        "es-MX": "El cristal a ocho décimos del camino: su figura es casi tan alta como la natural."
+      },
+      "params": {
+        "glass": 8
+      },
+      "file": "plates/the-glass-near-the-figure.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An eye, a standing figure, and a sheet of glass between them. The lines from the eye to the head and to the feet cut the glass at the height the figure must have there. The figure on the glass shrinks in the same measure as the glass comes nearer.",
+      "es-MX": "Un ojo, una figura de pie y un cristal entre los dos. Las líneas del ojo a la cabeza y a los pies cortan el cristal a la altura que la figura debe tener ahí. La figura del cristal disminuye en la misma medida en que el cristal se acerca."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

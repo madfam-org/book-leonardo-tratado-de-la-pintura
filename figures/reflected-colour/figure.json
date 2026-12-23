@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "reflected-colour",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/206",
+  "minHeightPx": 470,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "body": {
+      "type": "enum",
+      "values": [
+        "white",
+        "yellow",
+        "red"
+      ],
+      "default": "yellow"
+    },
+    "left": {
+      "type": "enum",
+      "values": [
+        "none",
+        "yellow",
+        "red"
+      ],
+      "default": "none"
+    },
+    "right": {
+      "type": "enum",
+      "values": [
+        "none",
+        "blue",
+        "red"
+      ],
+      "default": "blue"
+    }
+  },
+  "plates": [
+    {
+      "id": "yellow-beside-blue",
+      "label": {
+        "en": "A yellow body beside a blue card: its lower side is green.",
+        "es-MX": "Un cuerpo amarillo junto a un tablero azul: su parte baja es verde."
+      },
+      "params": {},
+      "file": "plates/yellow-beside-blue.svg",
+      "format": "svg"
+    },
+    {
+      "id": "white-between-two",
+      "label": {
+        "en": "A white body between a yellow card A and a blue one B: warm on one side, cold on the other, and grey where both meet.",
+        "es-MX": "Un cuerpo blanco entre un tablero amarillo A y uno azul B: cálido de un lado, frío del otro y gris donde se juntan."
+      },
+      "params": {
+        "body": "white",
+        "left": "yellow",
+        "right": "blue"
+      },
+      "file": "plates/white-between-two.svg",
+      "format": "svg"
+    },
+    {
+      "id": "red-beside-red",
+      "label": {
+        "en": "A red body beside a red card: its lower side is a deeper red than the side in the light.",
+        "es-MX": "Un cuerpo rojo junto a un tablero rojo: su parte baja es de un rojo más hondo que la que recibe la luz."
+      },
+      "params": {
+        "body": "red",
+        "left": "none",
+        "right": "red"
+      },
+      "file": "plates/red-beside-red.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A round body lit from above, with a coloured card on either side of its lower half. The light a card sends back is counted in three parts, red, green and blue, and the body returns its own share of each. A yellow body beside a blue card turns green, as the text says. A white body between a yellow and a blue card turns grey: paints mixed on a palette give green, and lights do not.",
+      "es-MX": "Un cuerpo redondo con luz de arriba y un tablero de color a cada lado de su mitad baja. La luz que devuelve un tablero se cuenta en tres partes, roja, verde y azul, y el cuerpo devuelve de cada una lo que le toca. Un cuerpo amarillo junto a un tablero azul se vuelve verde, como dice el texto. Uno blanco entre un tablero amarillo y otro azul se vuelve gris: los colores mezclados en la paleta dan verde, y las luces no."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

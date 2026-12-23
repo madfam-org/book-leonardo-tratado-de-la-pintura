@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "image-in-the-water",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/236",
+  "minHeightPx": 440,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "eye": {
+      "type": "number",
+      "min": 12,
+      "max": 96,
+      "default": 48,
+      "step": 4
+    },
+    "tower": {
+      "type": "number",
+      "min": 24,
+      "max": 104,
+      "default": 84,
+      "step": 4
+    }
+  },
+  "plates": [
+    {
+      "id": "the-top-is-seen",
+      "label": {
+        "en": "The eye B finds the top of the tower F in the water at C.",
+        "es-MX": "El ojo B halla en el agua, en C, lo alto de la torre F."
+      },
+      "params": {},
+      "file": "plates/the-top-is-seen.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-water-ends",
+      "label": {
+        "en": "From low down, with a tall tower, the water ends before the image of its top.",
+        "es-MX": "Desde muy abajo y con una torre alta, el agua se acaba antes de la imagen de lo alto."
+      },
+      "params": {
+        "eye": 12,
+        "tower": 104
+      },
+      "file": "plates/the-water-ends.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An eye B on one shore, a tower F on the other, and still water between them. The water shows the tower as if it stood upside down below, as deep as it is high. The line from the eye to the image of its top crosses the water at C, and turns there to the real top at the same slant.",
+      "es-MX": "Un ojo B en una orilla, una torre F en la otra y agua quieta en medio. El agua muestra la torre como si estuviera cabeza abajo, tan honda como es alta. La línea del ojo a la imagen de lo alto cruza el agua en C, y ahí se vuelve hacia lo alto verdadero con la misma inclinación."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "rejon-1784",
+    "type": "book",
+    "title": "El tratado de la pintura por Leonardo de Vinci, y los tres libros que sobre el mismo arte escribió Leon Bautista Alberti",
+    "author": [
+      {
+        "family": "Leonardo da Vinci"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Rejón de Silva",
+        "given": "Diego Antonio"
+      }
+    ],
+    "publisher": "Imprenta Real",
+    "publisher-place": "Madrid",
+    "issued": {
+      "date-parts": [
+        [
+          1784
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rigaud-1802",
+    "type": "book",
+    "title": "A Treatise on Painting, by Leonardo da Vinci",
+    "author": [
+      {
+        "family": "Leonardo da Vinci"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Rigaud",
+        "given": "John Francis"
+      }
+    ],
+    "publisher": "J. Taylor",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1802
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-57505",
+    "type": "webpage",
+    "title": "El tratado de la pintura (transcripción núm. 57505)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/57505",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-46915",
+    "type": "webpage",
+    "title": "A Treatise on Painting (transcription no. 46915)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/46915",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    }
+  }
+]

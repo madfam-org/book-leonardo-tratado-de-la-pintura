@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "place-of-the-painter",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/206",
+  "minHeightPx": 380,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 10,
+      "max": 170,
+      "default": 80,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "between-light-and-shadow",
+      "label": {
+        "en": "The painter D looks at the line where light and shadow part.",
+        "es-MX": "El pintor D mira la división de la luz y la sombra."
+      },
+      "params": {},
+      "file": "plates/between-light-and-shadow.svg",
+      "format": "svg"
+    },
+    {
+      "id": "with-the-light-behind",
+      "label": {
+        "en": "With the light almost behind, the painter sees the model without shadow, and flat.",
+        "es-MX": "Con la luz casi a la espalda, el pintor ve el modelo sin sombra, y plano."
+      },
+      "params": {
+        "place": 20
+      },
+      "file": "plates/with-the-light-behind.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left, from above: the window A B with its middle M, the model, half in light and half in shadow, and the painter at D. At the right, the model as the painter sees it. From beside the line where light and shadow part, both can be seen, and the model has relief. From near the window it looks flat.",
+      "es-MX": "A la izquierda, desde arriba: la ventana A B con su punto M, el modelo, mitad en luz y mitad en sombra, y el pintor en D. A la derecha, el modelo como el pintor lo ve. Desde la división de la luz y la sombra se ven las dos, y el modelo tiene relieve. Desde cerca de la ventana parece plano."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

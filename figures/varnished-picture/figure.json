@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "varnished-picture",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/206",
+  "minHeightPx": 400,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "viewer": {
+      "type": "number",
+      "min": 20,
+      "max": 340,
+      "default": 250,
+      "step": 5
+    },
+    "light": {
+      "type": "number",
+      "min": 20,
+      "max": 160,
+      "default": 60,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "in-the-shine",
+      "label": {
+        "en": "The viewer stands between E and C: the light of D shines back from the picture.",
+        "es-MX": "El que mira está entre E y C: la luz de D resalta de la pintura."
+      },
+      "params": {},
+      "file": "plates/in-the-shine.svg",
+      "format": "svg"
+    },
+    {
+      "id": "beside-the-light",
+      "label": {
+        "en": "The viewer stands between E and D: the light passes to one side.",
+        "es-MX": "El que mira está entre E y D: la luz pasa a un lado."
+      },
+      "params": {
+        "viewer": 90
+      },
+      "file": "plates/beside-the-light.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A room from above: the picture A B on the wall, the light at D, and someone who looks. The light turns back from the varnish as from a mirror. Between E and C some of it reaches the eye and hides a part of the picture. On the side of D nothing is hidden.",
+      "es-MX": "Una sala desde arriba: la pintura A B en la pared, la luz en D y alguien que mira. La luz resalta del barniz como de un espejo. Entre E y C una parte llega al ojo y oculta algo de la pintura. Del lado de D no se oculta nada."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

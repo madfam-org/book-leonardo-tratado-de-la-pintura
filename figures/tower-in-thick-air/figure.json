@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "tower-in-thick-air",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/300",
+  "minHeightPx": 540,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "eye": {
+      "type": "number",
+      "min": 0.5,
+      "max": 4.5,
+      "default": 1,
+      "step": 0.5
+    },
+    "fog": {
+      "type": "number",
+      "min": 0,
+      "max": 10,
+      "default": 5,
+      "step": 1
+    },
+    "tower": {
+      "type": "number",
+      "min": 1,
+      "max": 3,
+      "default": 1,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-near-tower",
+      "label": {
+        "en": "The eye N looks at the nearest tower through the four degrees of the air: its top is dark and its foot is pale.",
+        "es-MX": "El ojo N mira la torre más cercana a través de los cuatro grados del aire: lo alto es oscuro y el pie es claro."
+      },
+      "params": {},
+      "file": "plates/the-near-tower.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-far-tower",
+      "label": {
+        "en": "The eye looks at the farthest of three towers of one height: all of it is paler.",
+        "es-MX": "El ojo mira la más lejana de tres torres de igual altura: toda ella es más clara."
+      },
+      "params": {
+        "tower": 3,
+        "fog": 6
+      },
+      "file": "plates/the-far-tower.svg",
+      "format": "svg"
+    },
+    {
+      "id": "from-high-up",
+      "label": {
+        "en": "From high up, the eye sees the tops through clear air and the feet through all of it.",
+        "es-MX": "Desde lo alto, el ojo ve las cumbres por aire limpio y los pies a través de todo él."
+      },
+      "params": {
+        "eye": 4.5,
+        "tower": 2
+      },
+      "file": "plates/from-high-up.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, from the side: an eye, three towers of one height, and air in four degrees, each twice as thick as the one over it. Below, the same towers as that eye has them before it. The foot of a tower is lost before its top, and the farthest tower before the nearest.",
+      "es-MX": "Arriba, de costado: un ojo, tres torres de igual altura y el aire en cuatro grados, cada uno el doble de grueso que el de encima. Abajo, las mismas torres como ese ojo las tiene delante. El pie de una torre se pierde antes que lo alto, y la torre más lejana antes que la cercana."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

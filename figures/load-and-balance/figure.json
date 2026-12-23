@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "load-and-balance",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/268",
+  "minHeightPx": 470,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "load": {
+      "type": "number",
+      "min": 0,
+      "max": 60,
+      "default": 25,
+      "step": 5
+    },
+    "bends": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "the-man-bends",
+      "label": {
+        "en": "The man bends away from his load: the loaded shoulder is higher, and the line of all the weight falls through the foot.",
+        "es-MX": "El hombre se dobla al lado contrario de su carga: el hombro cargado queda más alto, y la línea de todo el peso cae por el pie."
+      },
+      "params": {},
+      "file": "plates/the-man-bends.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-man-upright",
+      "label": {
+        "en": "Upright under a heavy load: the line of all the weight falls outside the foot.",
+        "es-MX": "Derecho bajo un gran peso: la línea de todo el peso cae fuera del pie."
+      },
+      "params": {
+        "load": 45,
+        "bends": false
+      },
+      "file": "plates/the-man-upright.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A man stands on one leg with a load on his shoulder, seen from the front. The broken line falls from the centre of all the weight, his own and the load. While he bends away from the load it passes through the foot. If he stays upright it falls outside, and he cannot stand.",
+      "es-MX": "Un hombre se apoya en una pierna con un peso en el hombro, visto de frente. La línea cortada cae desde el centro de todo el peso, el suyo y el de la carga. Mientras se dobla al lado contrario, pasa por el pie. Si se queda derecho, cae fuera, y no puede sostenerse."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
