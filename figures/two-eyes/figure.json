@@ -7,7 +7,7 @@
   "usesWasm": false,
   "aspectRatio": "360/222",
   "minHeightPx": 430,
-  "maxPayloadKb": 32,
+  "maxPayloadKb": 48,
   "parameters": {
     "eyes": {
       "type": "enum",
